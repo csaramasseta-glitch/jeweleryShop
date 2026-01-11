@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Aurora Blue — Ювелирный дом</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-inner">
+        <div class="logo">
+            <span class="logo-icon">★</span>
+            <span class="logo-text">Aurora Blue</span>
+        </div>
+
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="#hero">Главная</a></li>
+                <li class="nav-dropdown">
+                    <a href="#collections">Коллекции</a>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a href="#collections">Кольца</a>
+                            <ul class="dropdown-submenu">
+                                <li>
+                                    <a href="#">Помолвочные</a>
+                                    <ul class="dropdown-subsubmenu">
+                                        <li><a href="#">С сапфиром</a></li>
+                                        <li><a href="#">С бриллиантом</a></li>
+                                        <li><a href="#">Комбинированное золото</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#">Обручальные</a>
+                                    <ul class="dropdown-subsubmenu">
+                                        <li><a href="#">Классика</a></li>
+                                        <li><a href="#">С гравировкой</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#">Коктейльные</a>
+                                    <ul class="dropdown-subsubmenu">
+                                        <li><a href="#">Крупные камни</a></li>
+                                        <li><a href="#">Авторский дизайн</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#collections">Украшения</a>
+                            <ul class="dropdown-submenu">
+                                <li>
+                                    <a href="#">Серьги</a>
+                                    <ul class="dropdown-subsubmenu">
+                                        <li><a href="#">Гвоздики</a></li>
+                                        <li><a href="#">Кольца</a></li>
+                                        <li><a href="#">Подвесные</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#">Колье</a>
+                                    <ul class="dropdown-subsubmenu">
+                                        <li><a href="#">Минимализм</a></li>
+                                        <li><a href="#">Коллекция Blue Night</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#custom">Индивидуальный заказ</a>
+                            <ul class="dropdown-submenu">
+                                <li>
+                                    <a href="#">Создать дизайн</a>
+                                    <ul class="dropdown-subsubmenu">
+                                        <li><a href="#">3D‑эскиз</a></li>
+                                        <li><a href="#">Подбор камней</a></li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <a href="#">Гравировка</a>
+                                    <ul class="dropdown-subsubmenu">
+                                        <li><a href="#">Текст</a></li>
+                                        <li><a href="#">Символы</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="#about">О бренде</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-btn" id="searchToggle" title="Поиск">
+                🔍
+            </button>
+            <button class="icon-btn" id="favoritesToggle" title="Избранное">
+                ♡
+                <span class="badge" id="favCount">0</span>
+            </button>
+            <button class="btn btn-outline" id="themeToggle">Тема</button>
+        </div>
+    </div>
+
+    <!-- Строка поиска -->
+    <div class="search-bar" id="searchBar">
+        <div class="container search-bar-inner">
+            <input type="text" id="searchInput" placeholder="Поиск украшений, коллекций, камней...">
+            <button class="btn btn-primary" id="searchBtn">Найти</button>
+            <div class="search-suggestions" id="searchSuggestions"></div>
+        </div>
+    </div>
+</header>
+
+<section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-inner">
+        <div class="hero-text">
+            <h1>Сияние синей ночи в золоте</h1>
+            <p>Ювелирные украшения с характером: глубокий синий, тёплое золото и бриллианты, которые не оставляют равнодушными.</p>
+            <div class="hero-actions">
+                <button class="btn btn-primary scroll-to" data-target="#collections">Смотреть коллекции</button>
+                <button class="btn btn-ghost" data-open-modal="visitModal">Записаться в бутик</button>
+            </div>
+            <div class="hero-tags">
+                <span class="tag">White & Yellow Gold</span>
+                <span class="tag">Сертификаты GIA</span>
+                <span class="tag">Персональный геммолог</span>
+            </div>
+        </div>
+
+        <div class="hero-showcase">
+            <div class="showcase-card">
+                <div class="showcase-label">Коллекция Blue Aurora</div>
+                <div class="showcase-ring"></div>
+                <div class="showcase-info">
+                    <div>
+                        <h3>Кольцо «Полярная звезда»</h3>
+                        <p>Сапфир огранки «овал», россыпь бриллиантов.</p>
+                    </div>
+                    <div class="showcase-price">
+                        <span class="price">145 000 ₽</span>
+                        <span class="monthly">от 7 900 ₽ / мес</span>
+                    </div>
+                </div>
+                <button class="btn btn-secondary" data-open-modal="quickViewModal">Быстрый просмотр</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="collections">
+    <div class="container">
+        <div class="section-header">
+            <h2>Коллекции украшений</h2>
+            <p>Выберите настроение: от лаконичного минимализма до яркого вечернего сияния.</p>
+        </div>
+
+        <!-- Фильтры и диапазон цены -->
+        <div class="filters-row">
+            <div class="filters">
+                <button class="chip chip-active" data-filter="all">Все</button>
+                <button class="chip" data-filter="rings">Кольца</button>
+                <button class="chip" data-filter="earrings">Серьги</button>
+                <button class="chip" data-filter="necklace">Колье</button>
+            </div>
+
+            <div class="price-filter">
+                <span class="price-label">Цена:</span>
+                <input type="range" id="priceRange" min="10" max="300" value="300">
+                <span class="price-value" id="priceRangeValue">до 300 тыс ₽</span>
+            </div>
+        </div>
+
+        <div class="cards-grid jewelry-grid">
+            <article class="card jewelry-card" data-category="rings" data-price="145">
+                <button class="fav-btn" title="В избранное">♡</button>
+                <div class="card-image" style="background-image:url('https://images.pexels.com/photos/1191531/pexels-photo-1191531.jpeg?auto=compress&cs=tinysrgb&w=800');"></div>
+                <div class="card-body">
+                    <h3>Кольцо «Полярная звезда»</h3>
+                    <p>Сапфир, бриллианты, белое золото 585.</p>
+                    <div class="card-footer">
+                        <span class="price">145 000 ₽</span>
+                        <button class="btn btn-small" data-open-modal="quickViewModal" data-product="Полярная звезда">Быстрый просмотр</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card jewelry-card" data-category="earrings" data-price="78">
+                <button class="fav-btn" title="В избранное">♡</button>
+                <div class="card-image" style="background-image:url('https://images.pexels.com/photos/2647933/pexels-photo-2647933.jpeg?auto=compress&cs=tinysrgb&w=800');"></div>
+                <div class="card-body">
+                    <h3>Серьги «Ночной город»</h3>
+                    <p>Синие топазы, бриллианты, жёлтое золото.</p>
+                    <div class="card-footer">
+                        <span class="price">78 000 ₽</span>
+                        <button class="btn btn-small btn-ghost-outline" data-open-modal="quickViewModal" data-product="Ночной город">Подробнее</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card jewelry-card" data-category="necklace" data-price="210">
+                <button class="fav-btn" title="В избранное">♡</button>
+                <div class="card-image" style="background-image:url('https://images.pexels.com/photos/1158438/pexels-photo-1158438.jpeg?auto=compress&cs=tinysrgb&w=800');"></div>
+                <div class="card-body">
+                    <h3>Колье «Северное сияние»</h3>
+                    <p>Сапфиры градиентной расцветки, бриллианты.</p>
+                    <div class="card-footer">
+                        <span class="price">210 000 ₽</span>
+                        <button class="btn btn-small" data-open-modal="quickViewModal" data-product="Северное сияние">Быстрый просмотр</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card jewelry-card" data-category="rings" data-price="55">
+                <button class="fav-btn" title="В избранное">♡</button>
+                <div class="card-image" style="background-image:url('https://images.pexels.com/photos/1082126/pexels-photo-1082126.jpeg?auto=compress&cs=tinysrgb&w=800');"></div>
+                <div class="card-body">
+                    <h3>Кольцо «Лунная линия»</h3>
+                    <p>Лаконичный обруч с бриллиантовой дорожкой.</p>
+                    <div class="card-footer">
+                        <span class="price">55 000 ₽</span>
+                        <button class="btn btn-small btn-ghost-outline" data-open-modal="quickViewModal" data-product="Лунная линия">Подробнее</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt" id="custom">
+    <div class="container custom-grid">
+        <div>
+            <div class="section-header section-header-left">
+                <h2>Индивидуальное ювелирное проектирование</h2>
+                <p>Создайте украшение, которое существует в единственном экземпляре — как и человек, для которого оно создано.</p>
+            </div>
+
+            <!-- Красивый трёхуровневый список процесса -->
+            <ul class="fancy-list">
+                <li>
+                    <span>Этап 1 — Идея</span>
+                    <ul>
+                        <li>
+                            <span>Вдохновение</span>
+                            <ul>
+                                <li mood="romantic">История любви</li>
+                                <li>Семейные символы</li>
+                            </ul>
+                        </li>
+                        <li>
+                            <span>Стиль</span>
+                            <ul>
+                                <li>Минимализм</li>
+                                <li>Винтаж</li>
+                                <li>Ар-деко</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li>
+                    <span>Этап 2 — Дизайн</span>
+                    <ul>
+                        <li>
+                            <span>3D‑эскиз</span>
+                            <ul>
+                                <li>Визуализация в синем золоте</li>
+                                <li>Просмотр в AR</li>
+                            </ul>
+                        </li>
+                        <li>
+                            <span>Подбор камней</span>
+                            <ul>
+                                <li>Сапфиры и бриллианты</li>
+                                <li>Гармония оттенков</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+
+            <button class="btn btn-secondary" data-open-modal="customModal">Обсудить проект</button>
+        </div>
+
+        <!-- Табы с материалами/камнями/уходом -->
+        <div class="tabs-card">
+            <div class="tabs-header">
+                <button class="tab-btn active" data-tab="materials">Металлы</button>
+                <button class="tab-btn" data-tab="stones">Камни</button>
+                <button class="tab-btn" data-tab="care">Уход</button>
+            </div>
+            <div class="tabs-body">
+                <div class="tab-pane active" id="materials">
+                    <h3>Благородные металлы</h3>
+                    <p>Мы работаем с золотом 585/750 пробы и платиной. Сине‑белые композиции достигаются с помощью особых лигатур и родиевого покрытия.</p>
+                    <ul class="mini-list">
+                        <li>Белое золото с холодным сиянием</li>
+                        <li>Жёлтое золото с тёплым подтоном</li>
+                        <li>Комбинированные изделия «two‑tone»</li>
+                    </ul>
+                </div>
+                <div class="tab-pane" id="stones">
+                    <h3>Драгоценные камни</h3>
+                    <p>В основе коллекции — сапфиры царской глубины и бриллианты высокого качества огранки.</p>
+                    <ul class="mini-list">
+                        <li>Синие сапфиры — главный акцент в стиле Aurora Blue</li>
+                        <li>Бриллианты с сертификатами GIA и HRD</li>
+                        <li>Индивидуальный подбор пары камней для кольца и серьг</li>
+                    </ul>
+                </div>
+                <div class="tab-pane" id="care">
+                    <h3>Уход за украшениями</h3>
+                    <p>Украшения любят внимание: своевременную чистку и бережное хранение.</p>
+                    <ul class="mini-list">
+                        <li>Профессиональная чистка в бутике — бесплатно раз в год</li>
+                        <li>Храните изделия отдельно, избегайте жёсткого контакта</li>
+                        <li>Снимайте украшения перед спортом и бассейном</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="about">
+    <div class="container about-grid">
+        <div>
+            <div class="section-header section-header-left">
+                <h2>О доме Aurora Blue</h2>
+                <p>Мы соединяем технологичность современных ювелирных стандартов и атмосферу вечернего неба над городом.</p>
+            </div>
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat-number" data-counter="12">0</span>
+                    <span class="stat-label">лет в ювелирном искусстве</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-counter="5800">0</span>
+                    <span class="stat-label">уникальных украшений</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-counter="4.95">0</span>
+                    <span class="stat-label">средний рейтинг гостей</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-card">
+            <h3>История бренда</h3>
+            <ul class="timeline">
+                <li>
+                    <span class="timeline-year">2014</span>
+                    <p>Открытие первого бутика Aurora Blue в историческом центре города.</p>
+                </li>
+                <li>
+                    <span class="timeline-year">2018</span>
+                    <p>Запуск коллекции Blue Aurora с сапфирами глубоких оттенков.</p>
+                </li>
+                <li>
+                    <span class="timeline-year">2023</span>
+                    <p>Внедрение AR‑примерки украшений и онлайн‑конструктора колец.</p>
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt" id="contacts">
+    <div class="container contact-grid">
+        <div>
+            <div class="section-header section-header-left">
+                <h2>Бутик и онлайн‑консультация</h2>
+                <p>Мы работаем по предварительной записи, чтобы уделить максимум внимания каждому гостю.</p>
+            </div>
+
+            <ul class="contact-list">
+                <li><strong>Адрес:</strong> ул. Сапфировая, 7, Кишинёв</li>
+                <li><strong>Телефон:</strong> +373 (000) 11‑22‑33</li>
+                <li><strong>График:</strong> ежедневно, 10:00 — 21:00</li>
+            </ul>
+        </div>
+
+        <form class="form" id="visitForm">
+            <div class="form-row">
+                <label>Ваше имя*</label>
+                <input type="text" name="name" required placeholder="Например, Мария">
+            </div>
+            <div class="form-row">
+                <label>Телефон*</label>
+                <input type="tel" name="phone" required placeholder="+373 ...">
+            </div>
+            <div class="form-row">
+                <label>Формат встречи</label>
+                <select name="format">
+                    <option value="offline">Личная встреча в бутике</option>
+                    <option value="online">Онлайн-консультация</option>
+                </select>
+            </div>
+            <div class="form-row">
+                <label>Комментарий</label>
+                <textarea name="comment" rows="3" placeholder="Повод, примерный бюджет, тип украшения..."></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Записаться</button>
+            <p class="form-message" id="visitMessage"></p>
+        </form>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <span>© 2026 Aurora Blue — ювелирный дом</span>
+        <div class="footer-links">
+            <button class="btn-link scroll-to" data-target="#hero">Наверх</button>
+            <button class="btn-link" data-open-modal="visitModal">Записаться</button>
+        </div>
+    </div>
+</footer>
+
+<!-- Модал: визит -->
+<div class="modal" id="visitModal">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+        <button class="modal-close" data-close-modal>×</button>
+        <h3>Запись в бутик Aurora Blue</h3>
+        <p>Оставьте свои контакты — мы перезвоним и уточним удобное время визита.</p>
+        <form class="form" id="visitQuickForm">
+            <div class="form-row">
+                <label>Имя*</label>
+                <input type="text" name="name" required>
+            </div>
+            <div class="form-row">
+                <label>Телефон*</label>
+                <input type="tel" name="phone" required>
+            </div>
+            <button class="btn btn-secondary" type="submit">Отправить</button>
+            <p class="form-message" id="visitQuickMessage"></p>
+        </form>
+    </div>
+</div>
+
+<!-- Модал: быстрый просмотр товара -->
+<div class="modal" id="quickViewModal">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+        <button class="modal-close" data-close-modal>×</button>
+        <h3 id="quickViewTitle">Быстрый просмотр</h3>
+        <p id="quickViewText">Детали выбранного украшения появятся здесь.</p>
+        <div class="quick-view-options">
+            <button class="btn btn-small btn-outline">3D‑просмотр</button>
+            <button class="btn btn-small">Добавить в избранное</button>
+        </div>
+    </div>
+</div>
+
+<!-- Модал: индивидуальный проект -->
+<div class="modal" id="customModal">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+        <button class="modal-close" data-close-modal>×</button>
+        <h3>Индивидуальный проект</h3>
+        <p>Опишите идею — дизайнер подготовит первые эскизы и подборку камней.</p>
+        <form class="form" id="customForm">
+            <div class="form-row">
+                <label>Имя*</label>
+                <input type="text" name="name" required>
+            </div>
+            <div class="form-row">
+                <label>Телефон*</label>
+                <input type="tel" name="phone" required>
+            </div>
+            <div class="form-row">
+                <label>Идея украшения</label>
+                <textarea name="idea" rows="3" placeholder="Кольцо, серьги, комплект, металл, камни..."></textarea>
+            </div>
+            <button class="btn btn-secondary" type="submit">Отправить заявку</button>
+            <p class="form-message" id="customMessage"></p>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
